@@ -1114,3 +1114,102 @@ footer {
   border-color: #fff;
   box-shadow: 0 4px 15px rgba(255, 255, 255, 0.3);
 }
+
+/* ========== YOUTUBE CLEAN THUMBNAIL FACADE ========== */
+.yt-facade {
+  position: relative;
+  width: 100%;
+  padding-top: 56.25%;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  background: #000;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.yt-facade:not(.is-playing):hover,
+.yt-facade:not(.is-playing):focus-visible {
+  border-color: rgba(255, 255, 255, 0.35);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+  outline: none;
+}
+
+.yt-facade img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease, filter 0.35s ease;
+}
+
+.yt-facade:not(.is-playing):hover img,
+.yt-facade:not(.is-playing):focus-visible img {
+  transform: scale(1.03);
+  filter: brightness(0.88);
+}
+
+.yt-facade::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: rgba(15, 23, 42, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  transform: translate(-50%, -50%) scale(0.9);
+  opacity: 0;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.yt-facade::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 7px 0 7px 12px;
+  border-color: transparent transparent transparent rgba(255, 255, 255, 0.9);
+  transform: translate(calc(-50% + 2px), -50%) scale(0.9);
+  opacity: 0;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+  pointer-events: none;
+  z-index: 3;
+}
+
+.yt-facade:not(.is-playing):hover::before,
+.yt-facade:not(.is-playing):focus-visible::before {
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1);
+}
+
+.yt-facade:not(.is-playing):hover::after,
+.yt-facade:not(.is-playing):focus-visible::after {
+  opacity: 1;
+  transform: translate(calc(-50% + 2px), -50%) scale(1);
+}
+
+.yt-facade.is-playing::before,
+.yt-facade.is-playing::after {
+  display: none;
+}
+
+.yt-facade iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
