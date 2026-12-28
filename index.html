@@ -46,6 +46,7 @@
                 <nav class="header-nav" id="headerNav">
                     <a href="speakers.html">登壇者</a>
                     <a href="#about">About</a>
+                    <a href="#booklet">Booklet</a>
                     <a href="#target">Target</a>
                     <a href="#program">Program</a>
                     <a href="#faq">FAQ</a>
@@ -137,6 +138,156 @@
                 <div class="about-photo-card">
                     <img src="about_melbourne.jpg" alt="メルボルン空港で新たな一歩を踏み出す挑戦者" class="about-photo">
                 </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BOOKLET SECTION -->
+    <section id="booklet" class="booklet-section">
+        <div class="container">
+            <h2 class="section-title reveal">
+                <span>Official Booklet</span>
+                勢い講演会メルボルン 創刊号
+            </h2>
+            <p class="booklet-lead reveal">
+                第1回〜第4回・全12名の挑戦の記録をまとめた記念ブックレット（全24ページ）です。<br>
+                ページの端をクリック・ドラッグして見開きでお楽しみいただけます。
+            </p>
+
+            <!-- Quick Jump TOC -->
+            <div class="booklet-toc" role="navigation" aria-label="ブックレット目次ジャンプ">
+                <button type="button" class="booklet-toc-btn active" data-page="0">表紙</button>
+                <button type="button" class="booklet-toc-btn" data-page="1">目次</button>
+                <button type="button" class="booklet-toc-btn" data-page="2">勢い講演会とは</button>
+                <button type="button" class="booklet-toc-btn" data-page="4">第1回</button>
+                <button type="button" class="booklet-toc-btn" data-page="8">第2回</button>
+                <button type="button" class="booklet-toc-btn" data-page="12">第3回</button>
+                <button type="button" class="booklet-toc-btn" data-page="16">第4回</button>
+                <button type="button" class="booklet-toc-btn" data-page="20">写真・映像</button>
+                <button type="button" class="booklet-toc-btn" data-page="21">スポンサー</button>
+            </div>
+
+            <!-- Interactive Flipbook Viewer -->
+            <div id="bookletViewer" class="booklet-viewer" data-zoom="1">
+                <div class="booklet-stage-wrap">
+                    <button type="button" class="booklet-nav-arrow prev" id="bookletArrowPrev" aria-label="前のページへ">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+
+                    <div class="booklet-stage-viewport" id="bookletViewport">
+                        <div class="booklet-stage-zoom" id="bookletZoomContainer">
+                            <div id="bookletFlipbook" class="booklet-flipbook is-cover-front">
+                                <div class="booklet-page" data-density="hard">
+                                    <img src="booklet/pages/page-01.jpg" alt="勢い講演会メルボルン 創刊号 表紙" draggable="false">
+                                </div>
+                                <div class="booklet-page">
+                                    <img src="booklet/pages/page-02.jpg" alt="勢い講演会メルボルン 創刊号 P.02 目次" draggable="false">
+                                </div>
+                                <div class="booklet-page">
+                                    <img src="booklet/pages/page-03.jpg" alt="勢い講演会メルボルン 創刊号 P.03 勢い講演会とは" draggable="false">
+                                </div>
+                                <div class="booklet-page">
+                                    <img src="booklet/pages/page-04.jpg" alt="勢い講演会メルボルン 創刊号 P.04 創設者メッセージ" draggable="false">
+                                </div>
+                                <div class="booklet-page">
+                                    <img src="booklet/pages/page-05.jpg" alt="勢い講演会メルボルン 創刊号 P.05 第1回" loading="lazy" draggable="false">
+                                </div>
+                                <div class="booklet-page">
+                                    <img src="booklet/pages/page-06.jpg" alt="勢い講演会メルボルン 創刊号 P.06 Yukiko Iguchi" loading="lazy" draggable="false">
+                                </div>
+                                <div class="booklet-page">
+                                    <img src="booklet/pages/page-07.jpg" alt="勢い講演会メルボルン 創刊号 P.07 Yuki Nagatsuka" loading="lazy" draggable="false">
+                                </div>
+                                <div class="booklet-page">
+                                    <img src="booklet/pages/page-08.jpg" alt="勢い講演会メルボルン 創刊号 P.08 Mickey Okabe" loading="lazy" draggable="false">
+                                </div>
+                                <div class="booklet-page">
+                                    <img src="booklet/pages/page-09.jpg" alt="勢い講演会メルボルン 創刊号 P.09 第2回" loading="lazy" draggable="false">
+                                </div>
+                                <div class="booklet-page">
+                                    <img src="booklet/pages/page-10.jpg" alt="勢い講演会メルボルン 創刊号 P.10 こうせい" loading="lazy" draggable="false">
+                                </div>
+                                <div class="booklet-page">
+                                    <img src="booklet/pages/page-11.jpg" alt="勢い講演会メルボルン 創刊号 P.11 西原兼臣" loading="lazy" draggable="false">
+                                </div>
+                                <div class="booklet-page">
+                                    <img src="booklet/pages/page-12.jpg" alt="勢い講演会メルボルン 創刊号 P.12 山中誠" loading="lazy" draggable="false">
+                                </div>
+                                <div class="booklet-page">
+                                    <img src="booklet/pages/page-13.jpg" alt="勢い講演会メルボルン 創刊号 P.13 第3回" loading="lazy" draggable="false">
+                                </div>
+                                <div class="booklet-page">
+                                    <img src="booklet/pages/page-14.jpg" alt="勢い講演会メルボルン 創刊号 P.14 鹿島圭介" loading="lazy" draggable="false">
+                                </div>
+                                <div class="booklet-page">
+                                    <img src="booklet/pages/page-15.jpg" alt="勢い講演会メルボルン 創刊号 P.15 川本 陽菜" loading="lazy" draggable="false">
+                                </div>
+                                <div class="booklet-page">
+                                    <img src="booklet/pages/page-16.jpg" alt="勢い講演会メルボルン 創刊号 P.16 田中康晴" loading="lazy" draggable="false">
+                                </div>
+                                <div class="booklet-page">
+                                    <img src="booklet/pages/page-17.jpg" alt="勢い講演会メルボルン 創刊号 P.17 第4回" loading="lazy" draggable="false">
+                                </div>
+                                <div class="booklet-page">
+                                    <img src="booklet/pages/page-18.jpg" alt="勢い講演会メルボルン 創刊号 P.18 Misato Yukimoto" loading="lazy" draggable="false">
+                                </div>
+                                <div class="booklet-page">
+                                    <img src="booklet/pages/page-19.jpg" alt="勢い講演会メルボルン 創刊号 P.19 つつみ みれい" loading="lazy" draggable="false">
+                                </div>
+                                <div class="booklet-page">
+                                    <img src="booklet/pages/page-20.jpg" alt="勢い講演会メルボルン 創刊号 P.20 マシューズ ゆり" loading="lazy" draggable="false">
+                                </div>
+                                <div class="booklet-page">
+                                    <img src="booklet/pages/page-21.jpg" alt="勢い講演会メルボルン 創刊号 P.21 写真と映像の記録" loading="lazy" draggable="false">
+                                </div>
+                                <div class="booklet-page">
+                                    <img src="booklet/pages/page-22.jpg" alt="勢い講演会メルボルン 創刊号 P.22 主催団体・会場提供" loading="lazy" draggable="false">
+                                </div>
+                                <div class="booklet-page">
+                                    <img src="booklet/pages/page-23.jpg" alt="勢い講演会メルボルン 創刊号 P.23 ゴールドスポンサー" loading="lazy" draggable="false">
+                                </div>
+                                <div class="booklet-page" data-density="hard">
+                                    <img src="booklet/pages/page-24.jpg" alt="勢い講演会メルボルン 創刊号 裏表紙・奥付" loading="lazy" draggable="false">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button type="button" class="booklet-nav-arrow next" id="bookletArrowNext" aria-label="次のページへ">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+                </div>
+
+                <!-- Control Bar -->
+                <div class="booklet-controls">
+                    <div class="booklet-ctrl-group">
+                        <button type="button" class="booklet-ctrl-btn" id="bookletPrev" aria-label="前のページ">
+                            <i class="fa-solid fa-chevron-left"></i> <span>前へ</span>
+                        </button>
+                        <div class="booklet-page-label" id="bookletPageLabel" aria-live="polite">表紙 / 24</div>
+                        <button type="button" class="booklet-ctrl-btn" id="bookletNext" aria-label="次のページ">
+                            <span>次へ</span> <i class="fa-solid fa-chevron-right"></i>
+                        </button>
+                    </div>
+
+                    <div class="booklet-ctrl-group booklet-ctrl-tools">
+                        <button type="button" class="booklet-ctrl-btn icon-only" id="bookletZoomOut" aria-label="縮小" title="縮小">
+                            <i class="fa-solid fa-magnifying-glass-minus"></i>
+                        </button>
+                        <span class="booklet-zoom-level" id="bookletZoomLevel">100%</span>
+                        <button type="button" class="booklet-ctrl-btn icon-only" id="bookletZoomIn" aria-label="拡大" title="拡大">
+                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                        </button>
+                        <button type="button" class="booklet-ctrl-btn icon-only" id="bookletFullscreen" aria-label="全画面表示" title="全画面表示">
+                            <i class="fa-solid fa-expand"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <p class="booklet-hint">
+                    <i class="fa-solid fa-hand-pointer"></i>
+                    ページの角をクリック・ドラッグ、または左右矢印キーでページをめくれます
+                </p>
             </div>
         </div>
     </section>
@@ -495,6 +646,8 @@
         </div>
     </footer>
 
+    <!-- StPageFlip (Interactive Booklet) -->
+    <script src="vendor/page-flip.browser.js"></script>
     <!-- Custom JS -->
     <script src="script.js"></script>
 </body>
